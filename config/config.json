@@ -1,0 +1,213 @@
+{
+  "nama_website": "Dojo Pondsel",
+  "versi": "1.0.0",
+  "deskripsi": "Website untuk memperkenalkan produk latihan karate dengan struktur organisasi yang jelas di Dojo Pondsel",
+  "author": "Dojo Pondsel Development Team",
+  "tahun_dibuat": 2026,
+  
+  "organisasi": {
+    "nama_sekolah": "Dojo Pondsel Training Center",
+    "lokasi": {
+      "jalan": "Jl. Merdeka No. 123",
+      "kota": "Bandung",
+      "provinsi": "Jawa Barat",
+      "kode_pos": "40123"
+    },
+    "kontak": {
+      "telepon": "(022) 1234-5678",
+      "email": "info@dojojondsel.com",
+      "website": "www.dojojondsel.com"
+    },
+    "jam_operasional": {
+      "senin_jumat": "15:00 - 20:00",
+      "sabtu": "09:00 - 18:00",
+      "minggu": "09:00 - 17:00"
+    }
+  },
+
+  "struktur_organisasi": {
+    "ketua_ranting": {
+      "nama": "Yustinus Sukasno",
+      "gelar": "Sensei",
+      "posisi": "Ketua Ranting",
+      "sabuk": "Hitam 4 Dan",
+      "pengalaman_tahun": 22,
+      "email": "yustinus@dojojondsel.com",
+      "telepon": "0815-1234-5678",
+      "keahlian": ["Leadership", "Strategi Organisasi", "Manajemen Bisnis", "Mentoring"],
+      "portfolio_page": "portfolio-yustinus.html"
+    },
+    "kepala_sekolah": {
+      "nama": "Sutrisno",
+      "gelar": "Sensei",
+      "sabuk": "Hitam 5 Dan",
+      "pengalaman_tahun": 25,
+      "keahlian": ["Kurikulum", "Strategi Bisnis", "Teknik Advanced"]
+    },
+    "koordinator_program": {
+      "nama": "Budi Santoso",
+      "gelar": "Sensei",
+      "sabuk": "Hitam 3 Dan",
+      "pengalaman_tahun": 18,
+      "keahlian": ["Program Latihan", "Manajemen Kelas"]
+    },
+    "admin_keuangan": {
+      "nama": "Siti Nurjanah",
+      "posisi": "Admin & Keuangan",
+      "keahlian": ["Administrasi", "Keuangan", "Database"]
+    },
+    "instruktur_senior": [
+      {
+        "nama": "Ahmad Ridho",
+        "gelar": "Sensei",
+        "sabuk": "Hitam 2 Dan",
+        "pengalaman_tahun": 12,
+        "spesialisasi": "Teknik Advanced & Kompetisi",
+        "kelas": ["Remaja", "Dewasa", "Atlet"]
+      },
+      {
+        "nama": "Rina Putri",
+        "gelar": "Sensei",
+        "sabuk": "Hitam 2 Dan",
+        "pengalaman_tahun": 10,
+        "spesialisasi": "Pembentukan Karakter & Dasar",
+        "kelas": ["Anak-anak", "Remaja"]
+      }
+    ],
+    "instruktur_junior": [
+      {
+        "nama": "Dani Kusuma",
+        "gelar": "Sensei",
+        "sabuk": "Hitam 1 Dan",
+        "pengalaman_tahun": 5,
+        "spesialisasi": "Program Anak-anak",
+        "kelas": ["Anak-anak", "Pemula"]
+      },
+      {
+        "nama": "Lisa Merdeka",
+        "gelar": "Sensei",
+        "sabuk": "Hitam 1 Dan",
+        "pengalaman_tahun": 4,
+        "spesialisasi": "Program Remaja",
+        "kelas": ["Remaja", "Pemula"]
+      }
+    ]
+  },
+
+  "program_latihan": [
+    {
+      "id": 1,
+      "nama": "Karate Anak-anak",
+      "usia_min": 5,
+      "usia_max": 10,
+      "deskripsi": "Program dasar karate untuk anak-anak",
+      "frekuensi_minggu": 2,
+      "durasi_menit": 60,
+      "harga_bulanan": 250000,
+      "fokus": [
+        "Dasar gerakan karate",
+        "Pembentukan karakter",
+        "Kedisiplinan dan fokus",
+        "Permainan edukatif"
+      ],
+      "instruktur": ["Rina Putri", "Dani Kusuma", "Lisa Merdeka"]
+    },
+    {
+      "id": 2,
+      "nama": "Karate Remaja",
+      "usia_min": 11,
+      "usia_max": 17,
+      "deskripsi": "Program menengah karate untuk remaja",
+      "frekuensi_minggu": 3,
+      "durasi_menit": 75,
+      "harga_bulanan": 350000,
+      "fokus": [
+        "Teknik mendalam",
+        "Persiapan kompetisi",
+        "Peningkatan prestasi",
+        "Pengembangan mental"
+      ],
+      "instruktur": ["Ahmad Ridho", "Rina Putri", "Dani Kusuma"]
+    },
+    {
+      "id": 3,
+      "nama": "Karate Dewasa",
+      "usia_min": 18,
+      "usia_max": 65,
+      "deskripsi": "Program lengkap karate untuk dewasa",
+      "frekuensi_minggu": 3,
+      "durasi_menit": 90,
+      "harga_bulanan": 400000,
+      "fokus": [
+        "Program lengkap",
+        "Pelatihan intensif",
+        "Sertifikasi resmi",
+        "Kebugaran dan kesehatan"
+      ],
+      "instruktur": ["Ahmad Ridho", "Budi Santoso"]
+    },
+    {
+      "id": 4,
+      "nama": "Program Atlet",
+      "kategori": "Kompetitor",
+      "deskripsi": "Program khusus untuk atllet karate profesional",
+      "frekuensi_minggu": 5,
+      "durasi_menit": 120,
+      "harga_bulanan": 750000,
+      "fokus": [
+        "Pelatihan eksklusif",
+        "Mentor berpengalaman",
+        "Persiapan kejuaraan",
+        "Strategi pertandingan"
+      ],
+      "instruktur": ["Ahmad Ridho", "Budi Santoso", "Sutrisno"]
+    }
+  ],
+
+  "keuntungan_memilih_kami": [
+    {
+      "id": 1,
+      "judul": "Instruktur Bersertifikat",
+      "deskripsi": "Semua instruktur memiliki sertifikasi internasional",
+      "icon": "✅"
+    },
+    {
+      "id": 2,
+      "judul": "Fasilitas Modern",
+      "deskripsi": "Dojo lengkap dengan peralatan standar kompetisi",
+      "icon": "✅"
+    },
+    {
+      "id": 3,
+      "judul": "Program Terstruktur",
+      "deskripsi": "Kurikulum yang jelas dan terukur untuk setiap level",
+      "icon": "✅"
+    },
+    {
+      "id": 4,
+      "judul": "Komunitas Solid",
+      "deskripsi": "Bergabung dengan ribuan peserta yang berdedikasi",
+      "icon": "✅"
+    }
+  ],
+
+  "fasilitas": [
+    "Dojo berstandar internasional",
+    "Matras tatami premium",
+    "Cermin untuk latihan teknik",
+    "Bag training dan punching bag",
+    "Ruang ganti dan kamar mandi",
+    "Area waiting room yang nyaman",
+    "Kantin dan minuman gratis"
+  ],
+
+  "jadwal_kelas": {
+    "senin": ["15:00-16:00 Anak-anak", "17:00-18:15 Remaja", "18:30-20:00 Dewasa"],
+    "selasa": ["15:00-16:00 Anak-anak", "17:00-18:15 Remaja", "18:30-20:00 Atlet"],
+    "rabu": ["15:00-16:00 Anak-anak", "17:00-18:15 Remaja", "18:30-20:00 Dewasa"],
+    "kamis": ["15:00-16:00 Anak-anak", "17:00-18:15 Remaja", "18:30-20:00 Atlet"],
+    "jumat": ["15:00-16:00 Anak-anak", "17:00-18:15 Remaja", "18:30-20:00 Dewasa"],
+    "sabtu": ["09:00-10:00 Anak-anak", "10:30-11:45 Remaja", "12:00-13:30 Dewasa", "14:00-16:00 Atlet"],
+    "minggu": ["09:00-10:00 Anak-anak", "10:30-11:45 Remaja", "12:00-13:30 Dewasa"]
+  }
+}

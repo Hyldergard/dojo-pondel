@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.VSCode/
+.idea/
+*.log
+.env
+dist/
+build/
+temp/
+.cache/

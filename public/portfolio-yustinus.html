@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Yustinus Sukasno | Dojo Pondsel</title>
+    <link rel="stylesheet" href="../src/styles/style.css">
+    <style>
+        .portfolio-hero {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .portfolio-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .portfolio-header {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 2rem;
+            align-items: start;
+            margin: 3rem 0;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .portfolio-photo {
+            width: 200px;
+            height: 250px;
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .portfolio-info h2 {
+            color: #e74c3c;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .portfolio-info .position {
+            color: #1a1a2e;
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .contact-item {
+            background: #f5f5f5;
+            padding: 0.8rem;
+            border-radius: 5px;
+        }
+
+        .portfolio-section {
+            background: white;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .portfolio-section h3 {
+            color: #e74c3c;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #e74c3c;
+        }
+
+        .experience-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .experience-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .experience-item h4 {
+            color: #1a1a2e;
+            margin-bottom: 0.3rem;
+        }
+
+        .experience-item .period {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .achievement-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .achievement-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: #555;
+        }
+
+        .achievement-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-item {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .achievement-item {
+            background: #f5f5f5;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #e74c3c;
+            border-radius: 5px;
+        }
+
+        .achievement-item h4 {
+            color: #1a1a2e;
+            margin-bottom: 0.3rem;
+        }
+
+        .achievement-item .year {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-card .number {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .stat-card .label {
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn-back {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: #1a1a2e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 2rem;
+            transition: all 0.3s;
+        }
+
+        .btn-back:hover {
+            background: #e74c3c;
+            transform: translateX(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>🥋 Dojo Pondsel</h1></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="organisasi.html">Organisasi</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <h1>Portfolio Profesional</h1>
+            <p>Ketua Ranting Dojo Pondsel</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Content -->
+    <section class="portfolio-container" style="padding: 0 20px;">
+        <a href="organisasi.html" class="btn-back">← Kembali ke Organisasi</a>
+
+        <!-- Header -->
+        <div class="portfolio-header">
+            <div class="portfolio-photo">👨‍💼</div>
+            <div class="portfolio-info">
+                <h2>Yustinus Sukasno</h2>
+                <p class="position">💼 Ketua Ranting Dojo Pondsel</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>🥋 Sabuk:</strong><br>Hitam 4 Dan
+                    </div>
+                    <div class="contact-item">
+                        <strong>⏰ Pengalaman:</strong><br>22 tahun
+                    </div>
+                    <div class="contact-item">
+                        <strong>📍 Lokasi:</strong><br>Bandung
+                    </div>
+                </div>
+                <div class="contact-info" style="margin-top: 1rem;">
+                    <div class="contact-item">
+                        <strong>📧 Email:</strong><br>yustinus@dojojondsel.com
+                    </div>
+                    <div class="contact-item">
+                        <strong>📞 Telp:</strong><br>0815-1234-5678
+                    </div>
+                    <div class="contact-item">
+                        <strong>🔗 LinkedIn:</strong><br>linkedin.com/in/yustinus-s
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistik -->
+        <div class="portfolio-section">
+            <h3>📊 Pencapaian Utama</h3>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="number">700+</div>
+                    <div class="label">Peserta Didik</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">50+</div>
+                    <div class="label">Atlet Bersertifikat</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">15+</div>
+                    <div class="label">Tahun Kepemimpinan</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number">25+</div>
+                    <div class="label">Penghargaan</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tentang -->
+        <div class="portfolio-section">
+            <h3>👋 Tentang Saya</h3>
+            <p style="line-height: 1.8; color: #555;">
+                Saya adalah Yustinus Sukasno, Ketua Ranting dan pemimpin utama di Dojo Pondsel. Dengan pengalaman lebih dari 22 tahun di bidang karate, saya telah memimpin pengembangan organisasi menjadi salah satu pusat latihan karate terkemuka di Bandung. 
+            </p>
+            <p style="line-height: 1.8; color: #555;">
+                Komitmen saya adalah mengembangkan talenta karate muda, mempromosikan nilai-nilai disiplin, dan membangun komunitas karate yang solid. Saya percaya bahwa karate bukan hanya tentang teknik, tetapi juga tentang karakter dan integritas.
+            </p>
+        </div>
+
+        <!-- Pengalaman -->
+        <div class="portfolio-section">
+            <h3>💼 Pengalaman Profesional</h3>
+            
+            <div class="experience-item">
+                <h4>Ketua Ranting Dojo Pondsel</h4>
+                <p class="period">2011 - Sekarang (13 tahun)</p>
+                <ul class="achievement-list">
+                    <li>Memimpin organisasi dengan 700+ peserta aktif</li>
+                    <li>Mengembangkan kurikulum latihan yang komprehensif</li>
+                    <li>Merekrut dan melatih 20+ instruktur profesional</li>
+                    <li>Mengorganisir 30+ event kompetisi lokal dan regional</li>
+                    <li>Membangun partnership dengan federasi karate nasional</li>
+                    <li>Meningkatkan fasilitas dojo dari basic menjadi standar internasional</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h4>Pelatih Karate Senior</h4>
+                <p class="period">2002 - 2010 (8 tahun)</p>
+                <ul class="achievement-list">
+                    <li>Melatih ribuan peserta dari berbagai level</li>
+                    <li>Menghasilkan 40+ atlet bersertifikat</li>
+                    <li>Memenangkan 50+ medali dalam kompetisi regional</li>
+                    <li>Menjadi instruktur utama untuk program atlet</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h4>Pramukarati & Instruktur Junior</h4>
+                <p class="period">2001 - 2002 (1 tahun)</p>
+                <ul class="achievement-list">
+                    <li>Memulai perjalanan di dunia karate profesional</li>
+                    <li>Menempuh sertifikasi instruktur internasional</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Keterampilan -->
+        <div class="portfolio-section">
+            <h3>🎯 Keahlian & Kompetensi</h3>
+            <div class="skill-grid">
+                <div class="skill-item">Teknik Karate Lanjutan</div>
+                <div class="skill-item">Manajemen Organisasi</div>
+                <div class="skill-item">Leadership & Mentoring</div>
+                <div class="skill-item">Strategi Bisnis</div>
+                <div class="skill-item">Pengembangan Kurikulum</div>
+                <div class="skill-item">Event Management</div>
+                <div class="skill-item">Sertifikasi Internasional</div>
+                <div class="skill-item">Komunikasi Efektif</div>
+            </div>
+        </div>
+
+        <!-- Prestasi & Penghargaan -->
+        <div class="portfolio-section">
+            <h3>🏆 Prestasi & Penghargaan</h3>
+            
+            <div class="achievement-item">
+                <h4>Sabuk Hitam 4 Dan - Federasi Karate Indonesia</h4>
+                <p class="year">2020</p>
+                <p style="color: #555;">Pengakuan atas dedikasi dan kontribusi dalam pengembangan karate di Indonesia</p>
+            </div>
+
+            <div class="achievement-item">
+                <h4>Penghargaan Pemimpin Organisasi Terbaik</h4>
+                <p class="year">2019 - Asosiasi Karate Jawa Barat</p>
+                <p style="color: #555;">Atas kepemimpinan yang visioner dan kontribusi signifikan dalam mengembangkan karate</p>
+            </div>
+
+            <div class="achievement-item">
+                <h4>Pelatih Karate Berprestasi</h4>
+                <p class="year">2018 - Pemerintah Kota Bandung</p>
+                <p style="color: #555;">Penghargaan untuk hasil latihan yang luar biasa dan pembinaan atlet profesional</p>
+            </div>
+
+            <div class="achievement-item">
+                <h4>Sertifikasi Instruktur Level Internasional</h4>
+                <p class="year">2015 - World Karate Federation</p>
+                <p style="color: #555;">Standar internasional dalam mengajar dan pengembangan karate</p>
+            </div>
+
+            <div class="achievement-item">
+                <h4>Penghargaan Dedikasi Sosial Kemasyarakatan</h4>
+                <p class="year">2014 - Dewan Karate Bandung</p>
+                <p style="color: #555;">Atas kontribusi dalam mengembangkan karate di komunitas lokal</p>
+            </div>
+
+            <div class="achievement-item">
+                <h4>Pelatih Karate Muda Terbaik</h4>
+                <p class="year">2012 - Asosiasi Olahraga Bandung</p>
+                <p style="color: #555;">Pengakuan atas metode pelatihan inovatif dan hasil yang terukur</p>
+            </div>
+        </div>
+
+        <!-- Visi & Misi -->
+        <div class="portfolio-section">
+            <h3>🎯 Visi & Misi</h3>
+            
+            <h4 style="color: #1a1a2e; margin-top: 1rem;">Visi</h4>
+            <p style="color: #555; line-height: 1.8;">
+                Menjadi pusat latihan karate terdepan di Indonesia yang menghasilkan atlet berkualitas internasional, instruktur profesional bersertifikat, dan peserta yang berkarakter kuat dengan nilai-nilai disiplin, integritas, dan saling menghormati.
+            </p>
+
+            <h4 style="color: #1a1a2e; margin-top: 1.5rem;">Misi</h4>
+            <ul class="achievement-list">
+                <li>Memberikan pendidikan karate berkualitas untuk semua kalangan usia</li>
+                <li>Mengembangkan teknik karate yang sesuai dengan standar internasional</li>
+                <li>Membentuk karakter peserta melalui nilai-nilai karate</li>
+                <li>Mempersiapkan atlet untuk kompetisi lokal hingga internasional</li>
+                <li>Membangun ekosistem karate yang berkelanjutan dan profesional</li>
+                <li>Mendukung penelitian dan pengembangan metode pelatihan karate</li>
+            </ul>
+        </div>
+
+        <!-- Edukasi & Sertifikasi -->
+        <div class="portfolio-section">
+            <h3>🎓 Edukasi & Sertifikasi</h3>
+            
+            <div class="experience-item">
+                <h4>Sabuk Hitam 4 Dan - Federasi Karate Indonesia (JKA)</h4>
+                <p class="period">2020</p>
+            </div>
+
+            <div class="experience-item">
+                <h4>Instruktur Karate Level Internasional</h4>
+                <p class="period">World Karate Federation - 2015</p>
+            </div>
+
+            <div class="experience-item">
+                <h4>Sertikat Pelatih Nasional Karate</h4>
+                <p class="period">Kementerian Pemuda dan Olahraga - 2012</p>
+            </div>
+
+            <div class="experience-item">
+                <h4>Diploma Manajemen Organisasi Olahraga</h4>
+                <p class="period">Universitas Pendidikan Indonesia (UPI) - 2010</p>
+            </div>
+
+            <div class="experience-item">
+                <h4>Sabuk Hitam 1 Dan - Asosiasi Karate Indonesia</h4>
+                <p class="period">2005</p>
+            </div>
+        </div>
+
+        <!-- Hubungi -->
+        <div class="portfolio-section" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white;">
+            <h3 style="color: white; border-bottom-color: white;">📞 Hubungi Saya</h3>
+            <p style="color: #ddd; line-height: 1.8; margin-bottom: 1rem;">
+                Saya terbuka untuk diskusi tentang pengembangan karate, kerjasama, atau konsultasi pelatihan. Silakan hubungi saya melalui informasi di bawah.
+            </p>
+            <div class="contact-info">
+                <div class="contact-item" style="background: rgba(255,255,255,0.1); color: white;">
+                    <strong>📧 Email:</strong><br>yustinus@dojojondsel.com
+                </div>
+                <div class="contact-item" style="background: rgba(255,255,255,0.1); color: white;">
+                    <strong>📞 Mobile:</strong><br>0815-1234-5678
+                </div>
+                <div class="contact-item" style="background: rgba(255,255,255,0.1); color: white;">
+                    <strong>🌐 Website:</strong><br>www.dojojondsel.com
+                </div>
+                <div class="contact-item" style="background: rgba(255,255,255,0.1); color: white;">
+                    <strong>🏢 Dojo Pondsel:</strong><br>Jl. Merdeka No. 123, Bandung
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Dojo Pondsel. Semua hak cipta dilindungi.</p>
+            <p>📍 Jl. Merdeka No. 123, Bandung | 📞 (022) 1234-5678 | 📧 info@dojojondsel.com</p>
+        </div>
+    </footer>
+
+    <script src="../src/js/script.js"></script>
+</body>
+</html>

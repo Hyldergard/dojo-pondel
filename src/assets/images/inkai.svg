@@ -1,0 +1,28 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Latar belakang lingkaran merah -->
+  <circle cx="100" cy="100" r="95" fill="#e74c3c" stroke="#1a1a2e" stroke-width="3"/>
+  
+  <!-- Kanji Inkai (印) - Stamp/Seal Symbol -->
+  <g transform="translate(100, 100)">
+    <!-- Persegi luar (outer square) -->
+    <rect x="-45" y="-45" width="90" height="90" fill="none" stroke="white" stroke-width="4" rx="2"/>
+    
+    <!-- Persegi dalam (middle square) -->
+    <rect x="-35" y="-35" width="70" height="70" fill="none" stroke="white" stroke-width="2" rx="2"/>
+    
+    <!-- Garis horizontal tengah -->
+    <line x1="-30" y1="0" x2="30" y2="0" stroke="white" stroke-width="3"/>
+    
+    <!-- Garis vertikal tengah -->
+    <line x1="0" y1="-30" x2="0" y2="30" stroke="white" stroke-width="3"/>
+    
+    <!-- Hiasan sudut (corner decorations) -->
+    <circle cx="-35" cy="-35" r="3" fill="white"/>
+    <circle cx="35" cy="-35" r="3" fill="white"/>
+    <circle cx="-35" cy="35" r="3" fill="white"/>
+    <circle cx="35" cy="35" r="3" fill="white"/>
+  </g>
+  
+  <!-- Teks di bawah -->
+  <text x="100" y="170" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1a1a2e">INKAI</text>
+</svg>
